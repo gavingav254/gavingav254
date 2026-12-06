@@ -1,6 +1,6 @@
 <!-- 🔥 HEADER BANNER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=wave&color=0:0f2027,50:1a3c4d,100:2c5364&height=280&section=header&text=Gavin%20Tyler&fontSize=48&fontColor=ffffff&animation=twinkling&desc=AI%20Orchestrator%20%7C%20Automation%20Architect" alt="Header" />
+  <img src="https://capsule-render.vercel.app/api?type=wave&color=0:0f2027,50:1a3c4d,100:2c5364&height=280&section=header&text=Gavin%20chesebe&fontSize=48&fontColor=ffffff&animation=twinkling&desc=AI%20Orchestrator%20%7C%20Automation%20Architect" alt="Header" />
 </p>
 
 <div align="center">
